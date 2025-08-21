@@ -1,0 +1,21 @@
+﻿<Properties StartupConfiguration="{7DB748B8-1559-C2D6-FC46-B5289E6A5B4B}|">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="59c7cae4-aa50-4a24-b3d3-999c465b4076" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Temp/GeneratedFromSurface-Custom-TransDepthWrite.shader">
+    <Files>
+      <File FileName="Temp/GeneratedFromSurface-Custom-TransDepthWrite.shader" Line="1685" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Pinnacle-IOS-Game-main" expanded="True" />
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

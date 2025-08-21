@@ -1,0 +1,35 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild*/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# VS / Rider
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Plugin binaries
+Assets/Plugins/
+Assets/Firebase/
+*.dll
+*.so
+*.bundle
+*.jar
+*.a
+
+# Large artifacts
+*.zip
+*.tar
+*.gz
+*.7z
+*.mp4
+*.mov
