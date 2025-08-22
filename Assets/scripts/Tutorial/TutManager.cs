@@ -233,8 +233,9 @@ public class TutManager : MonoBehaviour
         if (!UserData.hasPlayed)
         {
             UserData.UpdateGems(3);
+            UserData.UpdateHasPlayed();
         }
-        UserData.UpdateHasPlayed();
+        
         SceneManager.LoadScene("Home");
     }
 }

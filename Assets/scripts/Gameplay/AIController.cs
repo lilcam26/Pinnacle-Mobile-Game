@@ -24,7 +24,6 @@ public class AIController : MonoBehaviour
     private bool isJumping = false;
     private StartCountdown countdown;
     private List<Vector3> pillarPositions = new List<Vector3>();
-    private bool hasFallen;
     private float nextJumpTime = 3f;  
     public TextMeshProUGUI endCanvasHeader;  
     public TextMeshProUGUI timeText;              
@@ -38,7 +37,6 @@ public class AIController : MonoBehaviour
     {
         timer = FindObjectOfType<CountdownTimer>();
         player = FindObjectOfType<PlayerController>();
-        hasFallen = false;
         startPos = transform.position;
         currentPillar = startingPillar;
         pillarPositions.Add(currentPillar.transform.position);
@@ -67,7 +65,6 @@ public class AIController : MonoBehaviour
             transform.position = startPos;
             isJumping = false;
             currentPillar = startingPillar;
-            hasFallen = true;
             nextJumpTime = 0;
 
         }

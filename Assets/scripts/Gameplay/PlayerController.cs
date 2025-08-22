@@ -208,6 +208,10 @@ public class PlayerController : MonoBehaviour
         isJumping = true;
     }
 
+    private void OnTriggerEnter(Collider collider)
+    {
+        slider.setHeight(0);
+    }
 
     private void OnTriggerStay(Collider collider)
     {
@@ -222,10 +226,12 @@ public class PlayerController : MonoBehaviour
 
         if (collider.gameObject == FinalGem)
         {
+            countdown.start = false;
             coinCount += 2;
             itsCoin = true;
             Destroy(FinalGem);
             coinText.text = coinCount.ToString();
+            StartCoroutine(FadeInWinPanel());
         }
 
         if (!itsCoin)
@@ -234,14 +240,15 @@ public class PlayerController : MonoBehaviour
 
             float pillarTop = collider.bounds.max.y;
             float playerBottom = GetComponent<Collider>().bounds.min.y;
-            bool onTop = playerBottom >= pillarTop - 0.02f;      
+            bool onTop = playerBottom >= pillarTop - 0.02f;
 
             if (!onTop || Mathf.Abs(playerBody.velocity.y) > 0.05f) return;
 
-            slider.setHeight(0);
+            
 
             if (hit == currPillar || hit == firstPill)
             {
+                
                 if (isJumping)
                     playerBody.AddForce((-ForwardVector).normalized * 30f, ForceMode.Acceleration);
 
